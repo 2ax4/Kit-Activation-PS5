@@ -31,8 +31,7 @@ MAKE SURE YOU DEFEAT HV FIRST
 Sector `0x06` contains a signed clock offset, so this payload leaves it alone.
 The earlier three-write experiment changed `0x06`, `0x01`, and `0x09`, but the
 `0x06` timestamp write was erroneous and later restored to the console's
-original offset. The code supports the two known `0x01` states. The conditional
-`0x01` write in this combined ELF has not yet been live-tested.
+original offset. The code supports the two known `0x01` states.
 
 ## Build
 
