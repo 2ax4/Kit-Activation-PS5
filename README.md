@@ -55,13 +55,12 @@ The two `--verify-sector` inputs are optional, but using known authenticated
 records checks that the derived keys match that console before building. The
 generator never prints the keys.
 
-Build through WSL with the PS5 payload SDK at `/opt/ps5-payload-sdk`:
-
-```text
-make
-```
-
 Output: `PermDevAct.elf`. Run it through the existing 2.50 payload loader on a
 jailbroken devkit and monitor klog for `[PermDevAct]`. A successful write ends
 with `verified: activation expires in 500 days`. An ELF built with the blank
 template exits before any ICC or SNVS request.
+
+Credit: 
+Shuffle - Initial uart research 
+Flatz - help, tips, where to look etc all round the goat
+John Törnblom - sdk king appreciate you
