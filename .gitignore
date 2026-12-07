@@ -1,0 +1,6 @@
+src/console_keys.private.c
+*.elf
+src/kernel_icc_stub_bytes.h
+tests/*.so
+__pycache__/
+tests/__pycache__/
