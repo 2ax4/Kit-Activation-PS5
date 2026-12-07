@@ -4,6 +4,9 @@ One PS5 2.50 payload that refreshes a devkit's activation expiry to **500 days
 from its secure clock**. It uses an authenticated SNVS route tested on one
 2.50 devkit.
 
+MAKE SURE YOU DEFEAT HV FIRST
+
+
 ## What the ELF does
 
 1. Requires exact firmware `0x02500008`, the known 2.50 kernel layout, and
