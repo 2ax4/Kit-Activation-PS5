@@ -2,7 +2,7 @@
 
 One PS5 2.50 payload that refreshes a devkit's activation expiry to **500 days
 from its secure clock**. It uses an authenticated SNVS route tested on one
-2.50 devkit.
+2.50 devkit. Days can be edited obviously the oxymoron of perm and 500 days exists. 
 
 MAKE SURE YOU DEFEAT HV FIRST (i've included by build of jump table method, it will clear vmcbs all on all cores without rest mode it takes about 25 seconds)
 
@@ -59,7 +59,15 @@ jailbroken devkit and monitor klog for `[PermDevAct]`. A successful write ends
 with `verified: activation expires in 500 days`. An ELF built with the blank
 template exits before any ICC or SNVS request.
 
+```
 Credit: 
+
 Shuffle - Initial uart research 
+
 Flatz - help, tips, where to look etc all round the goat
+
 John Törnblom - sdk king appreciate you
+
+ChendoChap + Specter - byepervisor
+
+SonicIso - test dummy (thank you) discovered unbrick method if something goes wrong)```
