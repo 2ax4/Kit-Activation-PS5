@@ -4,7 +4,7 @@ One PS5 2.50 payload that refreshes a devkit's activation expiry to **500 days
 from its secure clock**. It uses an authenticated SNVS route tested on one
 2.50 devkit.
 
-MAKE SURE YOU DEFEAT HV FIRST
+MAKE SURE YOU DEFEAT HV FIRST (i've included by build of jump table method, it will clear vmcbs all on all cores without rest mode it takes about 25 seconds)
 
 
 ## What the ELF does
